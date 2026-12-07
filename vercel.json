@@ -2,6 +2,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/farmacia-manipulacao-paraibuna", "destination": "/paraibuna", "permanent": true },
+    { "source": "/manipulacao-paraibuna", "destination": "/paraibuna", "permanent": true },
+    { "source": "/homeopatia-paraibuna", "destination": "/paraibuna", "permanent": true },
+    { "source": "/veterinaria-paraibuna", "destination": "/paraibuna", "permanent": true },
+    { "source": "/regiao", "destination": "/vale-do-paraiba", "permanent": true },
+    { "source": "/cidades", "destination": "/vale-do-paraiba", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/laboratorio/formulas", "destination": "/index.html" },
     { "source": "/laboratorio", "destination": "/index.html" },
@@ -14,7 +22,11 @@
     { "source": "/vitrine", "destination": "/vitrine/index.html" },
     { "source": "/vitrine/(.*)", "destination": "/vitrine/index.html" },
     { "source": "/produtos", "destination": "/vitrine/index.html" },
-    { "source": "/produtos/(.*)", "destination": "/vitrine/index.html" }
+    { "source": "/produtos/(.*)", "destination": "/vitrine/index.html" },
+    { "source": "/paraibuna", "destination": "/paraibuna/index.html" },
+    { "source": "/paraibuna/(.*)", "destination": "/paraibuna/index.html" },
+    { "source": "/vale-do-paraiba", "destination": "/vale-do-paraiba/index.html" },
+    { "source": "/vale-do-paraiba/(.*)", "destination": "/vale-do-paraiba/index.html" }
   ],
   "headers": [
     {
@@ -30,6 +42,12 @@
       "source": "/imgs/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(sitemap\\.xml|robots\\.txt|llms\\.txt)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }
       ]
     }
   ]

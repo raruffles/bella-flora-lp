@@ -1,0 +1,23 @@
+# Bella Flora — robots.txt (SEO, GEO & AEO)
+# Atualizado em: 2026-12-07
+
+User-agent: *
+Allow: /
+
+# Rastreadores de busca por IA (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.farmaciabellaflora.com.br/sitemap.xml

@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <base href="/" />
+
+  <!-- SEO Primário: Paraibuna (SP) — Manipulação, Homeopatia e Veterinária -->
+  <title>Farmácia de Manipulação em Paraibuna | Homeopatia, Veterinária e Entrega</title>
+  <meta name="description" content="Manipulação de fórmulas, homeopatia e linha veterinária com entrega em Paraibuna (SP) e todo o Vale do Paraíba (valor a consultar). Continue suas fórmulas pelo WhatsApp (12) 98816-4931." />
+  <meta name="keywords" content="farmácia de manipulação paraibuna, manipulação paraibuna sp, homeopatia paraibuna, farmácia de manipulação veterinária paraibuna, manipulados pet paraibuna, entrega manipulados paraibuna, continuar fórmula manipulada paraibuna, rodovia dos tamoios, vale do paraíba, bella flora" />
+  <meta name="author" content="Bella Flora — São José dos Campos e Vale do Paraíba" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0E2A1E" />
+  <link rel="canonical" href="https://www.farmaciabellaflora.com.br/paraibuna" />
+
+  <!-- Metatags de Geolocalização (Paraibuna - SP | IBGE 3535606) -->
+  <meta name="geo.region" content="BR-SP" />
+  <meta name="geo.placename" content="Paraibuna, São Paulo" />
+  <meta name="geo.position" content="-23.3872;-45.6639" />
+  <meta name="ICBM" content="-23.3872, -45.6639" />
+
+  <!-- Open Graph / WhatsApp / Redes Sociais -->
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bella Flora — Manipulação, Homeopatia e Veterinária" />
+  <meta property="og:title" content="Manipulação, Homeopatia e Veterinária com Entrega em Paraibuna (SP)" />
+  <meta property="og:description" content="Envie a foto da receita ou do rótulo anterior pelo WhatsApp. Continuidade de fórmulas humanas, homeopáticas e pet com entrega em Paraibuna e todo o Vale (valor a consultar)." />
+  <meta property="og:url" content="https://www.farmaciabellaflora.com.br/paraibuna" />
+  <meta property="og:image" content="https://www.farmaciabellaflora.com.br/imgs/hero-pharmacist.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="800" />
+  <meta property="og:image:alt" content="Atendimento Bella Flora de manipulação, homeopatia e linha veterinária para Paraibuna e Vale do Paraíba" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Manipulação, Homeopatia e Veterinária em Paraibuna | Bella Flora" />
+  <meta name="twitter:description" content="Atendimento direto no WhatsApp e entrega em Paraibuna e todo o Vale do Paraíba (valor a consultar)." />
+  <meta name="twitter:image" content="https://www.farmaciabellaflora.com.br/imgs/hero-pharmacist.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="imgs/logo.png" />
+  <link rel="apple-touch-icon" href="imgs/logo.png" />
+
+  <!-- Fontes & Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Rastreamento de Conversão WhatsApp (Google Ads / gtag) -->
+  <script>
+    window.GOOGLE_ADS_ID = '';
+    window.GOOGLE_ADS_WA_SEND_TO = '';
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+
+    if (window.GOOGLE_ADS_ID) {
+      var gScript = document.createElement('script');
+      gScript.async = true;
+      gScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GOOGLE_ADS_ID;
+      document.head.appendChild(gScript);
+      gtag('js', new Date());
+      gtag('config', window.GOOGLE_ADS_ID);
+    }
+
+    function trackWhatsAppConversion(targetUrl, labelInfo) {
+      try {
+        gtag('event', 'whatsapp_click', {
+          'event_category': 'conversion',
+          'event_label': labelInfo || 'whatsapp_paraibuna'
+        });
+        if (window.GOOGLE_ADS_WA_SEND_TO && typeof gtag === 'function') {
+          gtag('event', 'conversion', { 'send_to': window.GOOGLE_ADS_WA_SEND_TO });
+        }
+      } catch (e) {}
+      return true;
+    }
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Montserrat"', 'system-ui', 'sans-serif'],
+            sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brandBlue: { DEFAULT: '#29A2E5', hover: '#1B90D4', light: '#EAF6FD', dark: '#0C6EA6' },
+            emerald: { 850: '#133e2d', 900: '#0E2A1E', 950: '#081C15' },
+            sage: { 50: '#F4F7F4', 100: '#E7EFE8', 200: '#D2E2D4', 500: '#4D7569', 700: '#2C443C', 800: '#1D302A', 900: '#14221D' },
+            sand: { 50: '#FAF8F5', 100: '#F4EFE6', 200: '#E7DFD1', 300: '#D5C8B4' },
+            wa: { DEFAULT: '#25D366', hover: '#20BA5A', dark: '#128C7E' }
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(19, 57, 38, 0.08)',
+            'elevated': '0 20px 40px -15px rgba(19, 57, 38, 0.12)',
+            'glow-wa': '0 10px 25px -5px rgba(37, 211, 102, 0.40)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Schema.org JSON-LD: SEO + GEO + AEO (LocalBusiness, Service, HowTo, Breadcrumb, FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Pharmacy", "LocalBusiness"],
+        "@id": "https://www.farmaciabellaflora.com.br/#business",
+        "name": "Bella Flora — Manipulação, Homeopatia e Veterinária",
+        "url": "https://www.farmaciabellaflora.com.br/",
+        "logo": "https://www.farmaciabellaflora.com.br/imgs/logo.png",
+        "image": "https://www.farmaciabellaflora.com.br/imgs/hero-pharmacist.jpg",
+        "description": "Atendimento com sede em São José dos Campos e entrega em domicílio para Paraibuna (via Rodovia dos Tamoios SP-099) e todos os 39 municípios do Vale do Paraíba (valor de entrega a consultar). Manipulação de fórmulas, homeopatia, linha veterinária para pets e suplementos Linha BF.",
+        "telephone": "+55-12-98816-4931",
+        "email": "contato@farmaciabellaflora.com.br",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São José dos Campos",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -23.2237,
+          "longitude": -45.9009
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "08:00",
+            "closes": "13:00"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Paraibuna",
+            "sameAs": "https://pt.wikipedia.org/wiki/Paraibuna"
+          },
+          { "@type": "City", "name": "São José dos Campos" },
+          { "@type": "City", "name": "Jambeiro" },
+          { "@type": "City", "name": "Natividade da Serra" },
+          { "@type": "City", "name": "Redenção da Serra" },
+          { "@type": "City", "name": "Jacareí" },
+          { "@type": "City", "name": "Caçapava" },
+          { "@type": "City", "name": "Taubaté" },
+          { "@type": "City", "name": "Caraguatatuba" },
+          { "@type": "AdministrativeArea", "name": "Região Metropolitana do Vale do Paraíba e Litoral Norte (RMVale)" }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "20",
+          "bestRating": "5"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços com Entrega em Paraibuna e Vale do Paraíba",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Manipulação de Fórmulas Personalizadas para Paraibuna",
+                "description": "Cápsulas, sachês, cremes, géis, dermocosméticos e soluções manipuladas sob medida com continuidade de receitas."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Homeopatia e Florais com Entrega em Paraibuna",
+                "description": "Glóbulos, gotas, tabletes homeopáticos, florais e extratos fitoterápicos com envio para toda a faixa de CEP 12260-000 a 12269-999."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Manipulação Veterinária para Pets em Paraibuna",
+                "description": "Fórmulas personalizadas para cães e gatos em doses ajustadas ao peso e formas que facilitam a aceitação, conforme prescrição veterinária."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Suplementos Alimentares Linha BF",
+                "description": "Catálogo com 25+ suplementos nutricionais, vitaminas e minerais quelatados para entrega em todo o Vale do Paraíba."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.farmaciabellaflora.com.br/paraibuna#webpage",
+        "url": "https://www.farmaciabellaflora.com.br/paraibuna",
+        "name": "Farmácia de Manipulação em Paraibuna | Homeopatia, Veterinária e Entrega",
+        "inLanguage": "pt-BR",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "about": { "@id": "https://www.farmaciabellaflora.com.br/#business" },
+        "breadcrumb": { "@id": "https://www.farmaciabellaflora.com.br/paraibuna#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.farmaciabellaflora.com.br/paraibuna#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.farmaciabellaflora.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Vale do Paraíba", "item": "https://www.farmaciabellaflora.com.br/vale-do-paraiba" },
+          { "@type": "ListItem", "position": 3, "name": "Paraibuna", "item": "https://www.farmaciabellaflora.com.br/paraibuna" }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "Como continuar ou pedir sua fórmula manipulada com entrega em Paraibuna",
+        "description": "Passo a passo para enviar sua receita ou rótulo anterior e receber manipulação, homeopatia ou fórmulas veterinárias em Paraibuna (SP).",
+        "totalTime": "PT3M",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Envie a foto da receita ou do rótulo pelo WhatsApp",
+            "text": "Chame o WhatsApp (12) 98816-4931 e envie uma foto nítida da prescrição médica, veterinária, homeopática ou do rótulo do seu frasco anterior."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Informe seu bairro ou CEP em Paraibuna",
+            "text": "Passe o endereço ou CEP (faixa 12260-000 a 12269-999) para receber o orçamento completo junto com o valor e prazo da entrega (a consultar)."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Aprove e receba em domicílio ou retire em SJC",
+            "text": "Após aprovação e pagamento via Pix ou cartão, seu pedido segue lacrado para entrega em Paraibuna ou fica separado para retirada em São José dos Campos."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "A Bella Flora entrega fórmulas manipuladas em Paraibuna (SP)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. A Bella Flora opera a partir de São José dos Campos, ligada a Paraibuna pela Rodovia dos Tamoios (SP-099), e realiza atendimento online pelo WhatsApp (12) 98816-4931 com entrega em domicílio para Paraibuna e todo o Vale do Paraíba. O valor da entrega é a consultar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso continuar uma fórmula que eu fazia em outra farmácia de Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Você pode enviar pelo WhatsApp (12) 98816-4931 a foto da sua receita válida ou do rótulo do frasco anterior para avaliação técnica de continuidade. Nossa equipe verifica os ativos, orienta quando uma nova prescrição é exigida e envia o orçamento sem compromisso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A Bella Flora atende pedidos de homeopatia para Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Atendemos solicitações de homeopatia e florais em apresentações como glóbulos, gotas e tabletes, além de fitoterápicos padronizados. Basta enviar a foto da orientação ou receita pelo WhatsApp (12) 98816-4931 para confirmar a disponibilidade da dinamização, prazo de preparo e valor da entrega."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês fazem manipulação veterinária para cães e gatos de Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Orçamos fórmulas veterinárias personalizadas para cães, gatos e pets com doses ajustadas ao peso do animal, em opções como cápsulas, suspensões orais, pastas e versões que facilitam a aceitação. Envie a receita veterinária pelo WhatsApp (12) 98816-4931 para conferir ativos e entrega."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o valor da entrega para Paraibuna e cidades do Vale?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O valor da entrega para Paraibuna e demais cidades do Vale do Paraíba é a consultar. A taxa varia conforme o bairro, o CEP (faixa 12260-000 a 12269-999 em Paraibuna) e o modal escolhido (entrega agendada ou Correios), sendo sempre informada antes da confirmação do pedido."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês têm loja física dentro de Paraibuna ou em São José dos Campos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A sede da Bella Flora fica em São José dos Campos (SP), a cerca de 38 a 43 km de Paraibuna pela Rodovia dos Tamoios (SP-099). Moradores de Paraibuna podem pedir 100% pelo WhatsApp com entrega em domicílio (valor a consultar) ou retirar pessoalmente quando estiverem em SJC."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais bairros de Paraibuna podem solicitar entrega em domicílio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos consultas de entrega para Centro, Vila Amélia, Vila Modesto, Vila Camargo, Vila de Fátima, Bela Vista, Colinas de Paraibuna, São Germano, Alto da Boa Vista, Alferes Bento, Bairro da Fartura e Bairro do Telles. Para endereços de zona rural, informe o CEP no WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como enviar receita médica, veterinária ou digital pelo WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fotografe a receita em local bem iluminado, mostrando nome do paciente ou pet, composição, posologia, data e assinatura do profissional, ou encaminhe o PDF da receita digital para o WhatsApp (12) 98816-4931. Para itens que exigem retenção de via original, nossa equipe informa o procedimento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A Bella Flora entrega apenas em Paraibuna ou em todo o Vale do Paraíba?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entregamos em todo o Vale do Paraíba e Litoral Norte (os 39 municípios da RMVale), incluindo São José dos Campos, Paraibuna, Jambeiro, Natividade da Serra, Redenção da Serra, Jacareí, Caçapava, Taubaté, Pindamonhangaba, Guaratinguetá e Caraguatatuba. O valor da entrega é sempre a consultar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual o horário de atendimento do WhatsApp para pedidos de Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nosso atendimento pelo WhatsApp (12) 98816-4931 funciona de segunda a sábado, das 08:00 às 20:00, e aos domingos, das 08:00 às 13:00. Mensagens enviadas fora do expediente ficam na fila prioritária para resposta logo na abertura do turno seguinte."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais formas de pagamento são aceitas nos pedidos para Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você pode pagar seu pedido via Pix com compensação imediata ou cartão de crédito por link de pagamento seguro. Para entregas com portador ou retirada em São José dos Campos, consulte também a disponibilidade de maquininha no momento do orçamento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o prazo de preparo e entrega das fórmulas em Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O prazo depende do tipo de formulação (manipulação, homeopatia, veterinária ou suplemento de pronta-entrega) e do modal de envio escolhido para o seu endereço em Paraibuna. Informamos a previsão exata de preparo e entrega diretamente no orçamento antes de você pagar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso pedir suplementos e vitaminas sem precisar de receita em Paraibuna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Nossa vitrine Linha BF reúne mais de 25 suplementos alimentares de venda livre, incluindo Magnésio Glicinato e Dimalato, Vitaminas D3, B12, C e K2, Ômega 3, Colágeno, Psyllium, Probióticos, Melatonina, Coenzima Q10 e Zinco Quelato, com envio para Paraibuna e todo o Vale."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Atendem cidades vizinhas a Paraibuna na Rodovia dos Tamoios (SP-099)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Além de Paraibuna, atendemos pedidos e consultamos entregas para moradores de Jambeiro, Natividade da Serra, Redenção da Serra, São Luiz do Paraitinga, Santa Branca, Salesópolis e Caraguatatuba, utilizando a ligação logística da Rodovia dos Tamoios e Correios."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como as fórmulas, homeopatias e itens veterinários são embalados no transporte?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Todos os pedidos saem identificados com rótulo completo, lote, validade, lacre de segurança inviolável e embalagem protetora contra impacto, luz e variação térmica no trajeto entre São José dos Campos e Paraibuna. Envios pelos Correios acompanham código de rastreamento."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    *, html, body, button, input, select, textarea, h1, h2, h3, h4, h5, h6, p, span, a, label {
+      font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    body { color: #1D302A; background-color: #FAF8F5; overflow-x: hidden; }
+    h1, h2, h3 { letter-spacing: -0.025em; }
+    .skip-link {
+      position: absolute; top: -999px; left: 1rem; background: #081C15; color: #FFFFFF;
+      padding: 0.75rem 1.25rem; z-index: 9999; border-radius: 0.75rem; font-weight: 700; font-size: 0.875rem;
+    }
+    .skip-link:focus { top: 1rem; outline: 3px solid #29A2E5; outline-offset: 2px; }
+    :focus-visible { outline: 2px solid #29A2E5; outline-offset: 3px; }
+    .apple-glass {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(20px) saturate(170%);
+      -webkit-backdrop-filter: blur(20px) saturate(170%);
+      border-bottom: 1px solid rgba(220, 215, 205, 0.65);
+    }
+    .apple-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(225, 220, 210, 0.85);
+      box-shadow: 0 10px 30px -10px rgba(8, 28, 21, 0.06);
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+    }
+    .apple-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(41, 162, 229, 0.45);
+      box-shadow: 0 22px 44px -16px rgba(8, 28, 21, 0.12);
+    }
+    .hero-pattern {
+      background-color: #FAF8F5;
+      background-image: radial-gradient(#E7DFD1 0.85px, transparent 0.85px);
+      background-size: 24px 24px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+      .apple-card:hover { transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-sand-50 text-sage-900 font-sans antialiased pb-24 sm:pb-0">
+  <a href="/paraibuna#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Faixa Superior de Atendimento Regional -->
+  <div class="bg-emerald-950 text-white text-xs sm:text-sm py-2.5 px-4 border-b border-emerald-900/70">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-emerald-800 text-emerald-100 font-bold uppercase tracking-wider text-xs">
+          <span class="w-2 h-2 rounded-full bg-wa"></span>
+          Atendimento Paraibuna
+        </span>
+        <span class="text-sage-200">Seg a Sáb <strong>08:00–20:00</strong> • Dom <strong>08:00–13:00</strong></span>
+      </div>
+      <div class="hidden md:flex items-center gap-5 text-sage-200">
+        <span><i class="bi bi-geo-alt-fill text-brandBlue mr-1" aria-hidden="true"></i>Corredor Tamoios (SP-099)</span>
+        <span><i class="bi bi-truck text-wa mr-1" aria-hidden="true"></i>Entrega em todo o Vale do Paraíba (valor a consultar)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Único -->
+  <header class="sticky top-0 z-40 apple-glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center gap-3 min-h-[44px]" aria-label="Voltar para a página inicial da Bella Flora">
+        <div class="w-11 h-11 rounded-2xl overflow-hidden shadow-soft border border-sand-200 bg-[#29A2E5] p-0.5 flex-shrink-0">
+          <img src="imgs/logo.png" alt="Logo Bella Flora" class="w-full h-full object-cover rounded-xl" width="44" height="44" />
+        </div>
+        <div>
+          <span class="font-bold text-xl sm:text-2xl tracking-tight text-emerald-950 block leading-none">Bella Flora</span>
+          <span class="text-[11px] font-semibold text-sage-700 uppercase tracking-widest block mt-0.5">Paraibuna &amp; Vale do Paraíba</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-sage-800" aria-label="Navegação principal">
+        <a href="/paraibuna#especialidades" class="hover:text-emerald-950 py-2">Especialidades</a>
+        <a href="/paraibuna#como-continuar" class="hover:text-emerald-950 py-2">Como Pedir</a>
+        <a href="/paraibuna#bairros" class="hover:text-emerald-950 py-2">Bairros &amp; Dados</a>
+        <a href="/paraibuna#duvidas" class="hover:text-emerald-950 py-2">FAQ (15)</a>
+        <a href="/vale-do-paraiba" class="hover:text-emerald-950 py-2">Todo o Vale</a>
+      </nav>
+
+      <a
+        href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento%20(manipula%C3%A7%C3%A3o%2C%20homeopatia%20ou%20veterin%C3%A1ria)%20e%20consultar%20o%20valor%20da%20entrega."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 bg-wa hover:bg-wa-hover text-emerald-950 font-bold text-sm px-4 sm:px-5 min-h-[44px] rounded-xl shadow-glow-wa transition-all whitespace-nowrap"
+        aria-label="Solicitar orçamento para Paraibuna pelo WhatsApp"
+      >
+        <i class="bi bi-whatsapp text-lg" aria-hidden="true"></i>
+        <span class="hidden sm:inline">Orçar no WhatsApp</span>
+        <span class="sm:hidden">WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Breadcrumb Semântico -->
+    <nav class="bg-white border-b border-sand-200 py-2.5 px-4 sm:px-6 lg:px-8" aria-label="Trilha de navegação">
+      <ol class="max-w-7xl mx-auto flex flex-wrap items-center gap-2 text-xs sm:text-sm text-sage-700">
+        <li><a href="/" class="hover:text-emerald-950 underline-offset-2 hover:underline">Início</a></li>
+        <li aria-hidden="true">/</li>
+        <li><a href="/vale-do-paraiba" class="hover:text-emerald-950 underline-offset-2 hover:underline">Vale do Paraíba</a></li>
+        <li aria-hidden="true">/</li>
+        <li class="font-bold text-emerald-950" aria-current="page">Paraibuna (SP)</li>
+        <li class="sm:ml-auto text-xs text-sage-700">
+          <time datetime="2026-12-07">Atualizado em 07/12/2026</time>
+        </li>
+      </ol>
+    </nav>
+
+    <!-- ESTÁGIO 1: HERO + SIMULADOR DE CONTINUIDADE DE FÓRMULA -->
+    <section class="hero-pattern pt-10 sm:pt-14 pb-14 sm:pb-20 border-b border-sand-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandBlue-light border border-brandBlue/30 text-brandBlue-dark text-xs sm:text-sm font-bold mb-5">
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span>Paraibuna (SP) • CEPs 12260-000 a 12269-999</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-emerald-950 leading-[1.14] mb-5">
+              Manipulação, Homeopatia e Veterinária com entrega em Paraibuna.
+            </h1>
+
+            <!-- Resumo AEO (~50 palavras, autocontido e datado para citação em IA) -->
+            <p class="text-sm sm:text-base text-sage-800 leading-relaxed bg-white/90 border border-sand-200 rounded-2xl p-4 sm:p-5 mb-6 shadow-sm text-left">
+              <strong>Resumo rápido (atualizado em dezembro de 2026):</strong> A <strong>Bella Flora</strong>, com sede em São José dos Campos a cerca de 38 a 43 km de Paraibuna pela Rodovia dos Tamoios (SP-099), atende moradores de Paraibuna pelo WhatsApp <strong>(12) 98816-4931</strong> com <strong>manipulação de fórmulas</strong>, <strong>homeopatia</strong>, <strong>linha veterinária</strong> e <strong>suplementos</strong>. Entrega em todo o Vale do Paraíba (<strong>valor a consultar</strong>).
+            </p>
+
+            <!-- Faixa de Destaque de Frete -->
+            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs sm:text-sm font-semibold text-emerald-950 bg-emerald-50 border border-emerald-200 px-4 py-2.5 rounded-2xl mb-7">
+              <i class="bi bi-truck text-wa-dark text-base" aria-hidden="true"></i>
+              <span>Entregamos em <strong>Paraibuna</strong> e em <strong>todo o Vale do Paraíba</strong> — <strong>valor de entrega a consultar</strong></span>
+            </div>
+
+            <!-- CTAs Principais -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 justify-center lg:justify-start max-w-xl mx-auto lg:mx-0">
+              <a
+                href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20quero%20enviar%20minha%20receita%20ou%20r%C3%B3tulo%20anterior%20para%20or%C3%A7amento%20e%20consultar%20o%20valor%20da%20entrega."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-3 bg-wa hover:bg-wa-hover text-emerald-950 font-extrabold text-base px-7 min-h-[54px] rounded-2xl shadow-glow-wa transition-all"
+              >
+                <i class="bi bi-whatsapp text-xl" aria-hidden="true"></i>
+                <span>Enviar Receita no WhatsApp</span>
+              </a>
+              <a
+                href="/paraibuna#especialidades"
+                class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sand-100 text-emerald-950 border border-sand-300 font-bold text-sm sm:text-base px-6 min-h-[54px] rounded-2xl shadow-soft transition-all"
+              >
+                <span>Ver Especialidades</span>
+                <i class="bi bi-arrow-down-short text-xl" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-sage-800 font-medium">
+              <span class="inline-flex items-center gap-1.5"><i class="bi bi-check-circle-fill text-wa-dark" aria-hidden="true"></i> Continuidade de fórmulas anteriores</span>
+              <span class="inline-flex items-center gap-1.5"><i class="bi bi-check-circle-fill text-wa-dark" aria-hidden="true"></i> Orçamento sem compromisso</span>
+              <span class="inline-flex items-center gap-1.5"><i class="bi bi-star-fill text-amber-500" aria-hidden="true"></i> 4,8 no Google (20 avaliações)</span>
+            </div>
+          </div>
+
+          <!-- Simulador Rápido Paraibuna -->
+          <div class="lg:col-span-5" id="orcamento-paraibuna">
+            <div class="bg-white rounded-3xl p-6 sm:p-7 border border-sand-200 shadow-elevated">
+              <div class="flex items-center gap-3 pb-4 border-b border-sand-100 mb-5">
+                <div class="w-11 h-11 rounded-xl bg-emerald-900 text-white flex items-center justify-center text-xl flex-shrink-0">
+                  <i class="bi bi-chat-square-heart-fill text-wa" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-brandBlue-dark block">Orçamento Direto • Paraibuna</span>
+                  <h2 class="text-lg font-extrabold text-emerald-950">Solicite cotação e frete agora</h2>
+                </div>
+              </div>
+
+              <form id="paraibunaBudgetForm" class="space-y-4" onsubmit="event.preventDefault(); submitParaibunaBudget();">
+                <div>
+                  <label for="pbName" class="block text-sm font-bold text-sage-900 mb-1.5">Seu nome</label>
+                  <input
+                    type="text"
+                    id="pbName"
+                    name="name"
+                    required
+                    autocomplete="name"
+                    placeholder="Ex: Ana Paula Silva"
+                    class="w-full px-4 min-h-[46px] text-sm rounded-xl bg-sand-50 border border-sand-300 focus:border-emerald-900 focus:bg-white transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="pbService" class="block text-sm font-bold text-sage-900 mb-1.5">O que você precisa?</label>
+                  <select
+                    id="pbService"
+                    name="service"
+                    class="w-full px-4 min-h-[46px] text-sm rounded-xl bg-sand-50 border border-sand-300 focus:border-emerald-900 focus:bg-white transition-colors cursor-pointer"
+                  >
+                    <option value="Manipulação de Fórmulas Personalizadas">Manipulação de Fórmulas (uso humano)</option>
+                    <option value="Continuidade de Fórmula Anterior (troca de farmácia)">Continuidade de Fórmula Anterior</option>
+                    <option value="Homeopatia &amp; Florais">Homeopatia &amp; Florais (glóbulos / gotas)</option>
+                    <option value="Manipulação Veterinária (Cães, Gatos e Pets)">Manipulação Veterinária (Pets)</option>
+                    <option value="Suplementos Alimentares Linha BF">Suplementos &amp; Vitaminas Linha BF</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="pbNeighborhood" class="block text-sm font-bold text-sage-900 mb-1.5">Bairro em Paraibuna ou cidade do Vale</label>
+                  <select
+                    id="pbNeighborhood"
+                    name="neighborhood"
+                    class="w-full px-4 min-h-[46px] text-sm rounded-xl bg-sand-50 border border-sand-300 focus:border-emerald-900 focus:bg-white transition-colors cursor-pointer"
+                  >
+                    <option value="Centro — Paraibuna">Centro — Paraibuna</option>
+                    <option value="Vila Amélia — Paraibuna">Vila Amélia — Paraibuna</option>
+                    <option value="Vila Modesto — Paraibuna">Vila Modesto — Paraibuna</option>
+                    <option value="Vila Camargo — Paraibuna">Vila Camargo — Paraibuna</option>
+                    <option value="Vila de Fátima — Paraibuna">Vila de Fátima — Paraibuna</option>
+                    <option value="Bela Vista — Paraibuna">Bela Vista — Paraibuna</option>
+                    <option value="Colinas de Paraibuna — Paraibuna">Colinas de Paraibuna</option>
+                    <option value="São Germano — Paraibuna">São Germano — Paraibuna</option>
+                    <option value="Alto da Boa Vista — Paraibuna">Alto da Boa Vista — Paraibuna</option>
+                    <option value="Alferes Bento — Paraibuna">Alferes Bento — Paraibuna</option>
+                    <option value="Bairro da Fartura — Paraibuna">Bairro da Fartura — Paraibuna</option>
+                    <option value="Bairro do Telles / Telles II — Paraibuna">Bairro do Telles / Telles II</option>
+                    <option value="Zona Rural / Outro bairro de Paraibuna">Zona Rural / Outro bairro de Paraibuna</option>
+                    <option value="Jambeiro / Natividade da Serra / Redenção da Serra">Jambeiro / Natividade / Redenção da Serra</option>
+                    <option value="Outra cidade do Vale do Paraíba">Outra cidade do Vale do Paraíba</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="pbFormat" class="block text-sm font-bold text-sage-900 mb-1.5">Como prefere enviar sua fórmula?</label>
+                  <select
+                    id="pbFormat"
+                    name="format"
+                    class="w-full px-4 min-h-[46px] text-sm rounded-xl bg-sand-50 border border-sand-300 focus:border-emerald-900 focus:bg-white transition-colors cursor-pointer"
+                  >
+                    <option value="Vou enviar foto da receita no WhatsApp">Foto da receita no WhatsApp</option>
+                    <option value="Vou enviar foto do rótulo do frasco anterior">Foto do rótulo do frasco anterior</option>
+                    <option value="Vou enviar receita digital (PDF)">Receita digital em PDF</option>
+                    <option value="Quero tirar dúvida ou pedir suplemento">Dúvida rápida / suplemento</option>
+                  </select>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full bg-wa hover:bg-wa-hover text-emerald-950 font-extrabold text-sm sm:text-base min-h-[52px] px-5 rounded-xl shadow-glow-wa flex items-center justify-center gap-2.5 transition-all"
+                >
+                  <i class="bi bi-whatsapp text-xl" aria-hidden="true"></i>
+                  <span>Continuar no WhatsApp</span>
+                </button>
+              </form>
+
+              <p class="text-xs text-center text-sage-700 mt-3 leading-relaxed">
+                <i class="bi bi-info-circle text-brandBlue-dark mr-1" aria-hidden="true"></i>
+                <strong>Entrega em todo o Vale do Paraíba:</strong> valor e prazo de entrega a consultar conforme o CEP.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 2: ACOLHIMENTO & CONTINUIDADE DE TRATAMENTO (ÉTICO, SEM CITAR MARCA CONCORRENTE) -->
+    <section class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white border-b border-sand-200">
+      <div class="max-w-6xl mx-auto">
+        <div class="rounded-3xl bg-emerald-950 text-white p-7 sm:p-11 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-elevated">
+          <div class="lg:col-span-8">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-brandBlue bg-emerald-900 px-3 py-1 rounded-full border border-brandBlue/30 mb-3">
+              Continuidade Sem Interrupção
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-4">
+              Ficou sem unidade local de manipulação em Paraibuna? Seu tratamento não precisa parar.
+            </h2>
+            <p class="text-sage-200 text-sm sm:text-base leading-relaxed mb-4">
+              Quando uma unidade física de manipulação fecha na cidade, quem usa <strong>fórmulas contínuas, homeopatia ou manipulados veterinários</strong> não precisa perder meio dia na estrada para fazer orçamento.
+            </p>
+            <p class="text-sage-100 text-sm sm:text-base leading-relaxed">
+              Pelo WhatsApp da Bella Flora, você envia a foto da sua receita válida ou do rótulo anterior, recebe a cotação junto com o <strong>valor da entrega (a consultar)</strong> e combina o recebimento no seu endereço em Paraibuna ou em qualquer cidade do Vale do Paraíba.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <div class="bg-emerald-900/90 border border-emerald-800 rounded-2xl p-4 text-sm space-y-2.5">
+              <div class="flex items-start gap-2.5">
+                <i class="bi bi-camera-fill text-wa mt-0.5" aria-hidden="true"></i>
+                <span>Aceitamos foto da receita, PDF digital ou foto do rótulo para conferência.</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <i class="bi bi-signpost-2-fill text-brandBlue mt-0.5" aria-hidden="true"></i>
+                <span>Base próxima: acesso direto de São José dos Campos pela <strong>SP-099 (Tamoios)</strong>.</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <i class="bi bi-truck text-wa mt-0.5" aria-hidden="true"></i>
+                <span>Entrega em domicílio em Paraibuna e em todo o Vale (valor a consultar).</span>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Moro%20em%20Paraibuna%20e%20preciso%20dar%20continuidade%20%C3%A0%20minha%20f%C3%B3rmula.%20Posso%20enviar%20a%20foto%20da%20receita%20ou%20do%20r%C3%B3tulo%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full min-h-[48px] px-5 bg-wa hover:bg-wa-hover text-emerald-950 font-extrabold text-sm rounded-xl flex items-center justify-center gap-2 transition-all"
+            >
+              <i class="bi bi-whatsapp text-lg" aria-hidden="true"></i>
+              <span>Transferir Minha Fórmula</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 3: AS 3 ESPECIALIDADES PRINCIPAIS (MANIPULAÇÃO, HOMEOPATIA, VETERINÁRIA) + SUPLEMENTOS -->
+    <section id="especialidades" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-900 bg-sage-100 px-3.5 py-1.5 rounded-full mb-3">
+          Atendimento Completo Paraibuna
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-emerald-950 mb-3">
+          Manipulação, Homeopatia e Veterinária em um só WhatsApp
+        </h2>
+        <p class="text-sage-700 text-sm sm:text-base leading-relaxed">
+          Concentre os pedidos da sua família e dos seus pets em um único atendimento e economize tempo no frete para Paraibuna (valor a consultar).
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Pilar 1: Manipulação -->
+        <article class="apple-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sand-100">
+              <img src="imgs/capsules-magistral.jpg" alt="Cápsulas e fórmulas manipuladas personalizadas Bella Flora" class="w-full h-full object-cover" loading="lazy" width="600" height="400" />
+              <span class="absolute top-3 left-3 bg-emerald-950 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Uso Humano</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-extrabold text-emerald-950 mb-2">Manipulação de Fórmulas</h3>
+              <p class="text-sm text-sage-800 leading-relaxed mb-4">
+                A Bella Flora manipula fórmulas personalizadas sob medida em cápsulas, sachês, gotas, xaropes, géis, cremes e dermocosméticos conforme prescrição.
+              </p>
+              <ul class="text-sm text-sage-700 space-y-2 mb-5">
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Dosagens exatas e combinações em menos cápsulas</span></li>
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Opções livres de glúten, lactose e corantes</span></li>
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Dermocosméticos, nutrição clínica e uso contínuo</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20gostaria%20de%20or%C3%A7ar%20uma%20f%C3%B3rmula%20de%20manipula%C3%A7%C3%A3o%20e%20consultar%20o%20valor%20da%20entrega."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full min-h-[46px] px-4 bg-emerald-900 hover:bg-emerald-950 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-2 transition-colors"
+            >
+              <i class="bi bi-whatsapp text-wa" aria-hidden="true"></i>
+              <span>Orçar Manipulação</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Pilar 2: Homeopatia -->
+        <article class="apple-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-sand-100">
+              <img src="imgs/herbal-phytotherapy.jpg" alt="Homeopatia, florais e extratos naturais com entrega em Paraibuna" class="w-full h-full object-cover" loading="lazy" width="600" height="400" />
+              <span class="absolute top-3 left-3 bg-brandBlue-dark text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Equilíbrio Natural</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-extrabold text-emerald-950 mb-2">Homeopatia &amp; Florais</h3>
+              <p class="text-sm text-sage-800 leading-relaxed mb-4">
+                Atendimento para fórmulas homeopáticas, florais e fitoterápicos padronizados com cuidado de preparo, proteção contra luz e envio seguro para Paraibuna.
+              </p>
+              <ul class="text-sm text-sage-700 space-y-2 mb-5">
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Glóbulos, gotas, tabletes e soluções conforme receita</span></li>
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Florais e extratos botânicos padronizados</span></li>
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Embalagem protegida para transporte seguro</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20gostaria%20de%20or%C3%A7ar%20homeopatia%20ou%20florais%20e%20consultar%20o%20valor%20da%20entrega."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full min-h-[46px] px-4 bg-emerald-900 hover:bg-emerald-950 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-2 transition-colors"
+            >
+              <i class="bi bi-whatsapp text-wa" aria-hidden="true"></i>
+              <span>Orçar Homeopatia</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Pilar 3: Veterinária -->
+        <article class="apple-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-48 overflow-hidden relative bg-emerald-950 flex items-center justify-center">
+              <img src="imgs/lab-sterile.jpg" alt="Manipulação veterinária com dosagem ajustada para cães e gatos" class="w-full h-full object-cover opacity-85" loading="lazy" width="600" height="400" />
+              <span class="absolute top-3 left-3 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Linha Pet &amp; Vet</span>
+              <span class="absolute bottom-3 right-3 bg-white/95 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full shadow">
+                <i class="bi bi-heart-pulse-fill text-amber-600 mr-1" aria-hidden="true"></i>Cães, Gatos &amp; Pets
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-extrabold text-emerald-950 mb-2">Manipulação Veterinária</h3>
+              <p class="text-sm text-sage-800 leading-relaxed mb-4">
+                Cuidado personalizado para receitas veterinárias em Paraibuna, com foco na dosagem exata para o porte do animal e praticidade na hora de administrar.
+              </p>
+              <ul class="text-sm text-sage-700 space-y-2 mb-5">
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Doses sob medida para filhotes, adultos e idosos</span></li>
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Suspensões, pastas, cápsulas e opções palatáveis*</span></li>
+                <li class="flex items-start gap-2"><i class="bi bi-check-circle-fill text-wa-dark mt-0.5" aria-hidden="true"></i><span>Confirmação de viabilidade direto pelo WhatsApp</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20gostaria%20de%20or%C3%A7ar%20uma%20receita%20veterin%C3%A1ria%20para%20meu%20pet%20e%20consultar%20o%20valor%20da%20entrega."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full min-h-[46px] px-4 bg-emerald-900 hover:bg-emerald-950 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-2 transition-colors"
+            >
+              <i class="bi bi-whatsapp text-wa" aria-hidden="true"></i>
+              <span>Orçar Receita Pet</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="text-xs text-sage-700 text-center mt-5">
+        *Disponibilidade de ativos, sabores e formas farmacêuticas veterinárias e homeopáticas confirmada no orçamento conforme a prescrição enviada.
+      </p>
+
+      <!-- Faixa Suplementos Linha BF -->
+      <div class="mt-8 bg-white rounded-3xl p-6 sm:p-8 border border-sand-200 shadow-soft flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-start sm:items-center gap-4">
+          <img src="imgs/vitamins-supplements.jpg" alt="Suplementos e vitaminas Linha BF" class="w-16 h-16 rounded-2xl object-cover flex-shrink-0 border border-sand-200" loading="lazy" width="64" height="64" />
+          <div>
+            <h3 class="text-lg font-extrabold text-emerald-950">Também quer incluir suplementos no mesmo frete?</h3>
+            <p class="text-sm text-sage-700 mt-1">
+              Temos mais de 25 suplementos na Linha BF: Magnésio Glicinato e Dimalato, Vitaminas D3, B12, C e K2, Ômega 3, Colágeno, Melatonina, Psyllium, Probióticos, Coenzima Q10 e Zinco Quelato.
+            </p>
+          </div>
+        </div>
+        <a href="/vitrine" class="flex-shrink-0 inline-flex items-center justify-center gap-2 px-5 min-h-[46px] bg-brandBlue-light hover:bg-brandBlue text-brandBlue-dark hover:text-white font-bold text-sm rounded-xl border border-brandBlue/30 transition-colors whitespace-nowrap">
+          <span>Ver 25+ Suplementos</span>
+          <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 4: COMO FUNCIONA EM 3 PASSOS -->
+    <section id="como-continuar" class="py-16 px-4 sm:px-6 lg:px-8 bg-white border-y border-sand-200">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-900 bg-sage-100 px-3.5 py-1.5 rounded-full mb-3">
+            Sem Filas e Sem Estrada
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-emerald-950">
+            Como pedir em 3 passos simples
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="apple-card rounded-3xl p-7">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-900 text-white font-extrabold text-lg flex items-center justify-center mb-4">1</div>
+            <h3 class="text-lg font-extrabold text-emerald-950 mb-2">Envie a foto da receita ou rótulo</h3>
+            <p class="text-sm text-sage-700 leading-relaxed">
+              Chame no WhatsApp <strong>(12) 98816-4931</strong> e mande uma foto legível da prescrição (médica, homeopática ou veterinária), PDF digital ou do rótulo anterior.
+            </p>
+          </div>
+          <div class="apple-card rounded-3xl p-7">
+            <div class="w-12 h-12 rounded-2xl bg-brandBlue-dark text-white font-extrabold text-lg flex items-center justify-center mb-4">2</div>
+            <h3 class="text-lg font-extrabold text-emerald-950 mb-2">Receba valor e frete transparente</h3>
+            <p class="text-sm text-sage-700 leading-relaxed">
+              Informe seu bairro ou CEP de Paraibuna. Passamos o preço das fórmulas, o prazo de preparo e o <strong>valor da entrega (a consultar)</strong> antes de você aprovar.
+            </p>
+          </div>
+          <div class="apple-card rounded-3xl p-7">
+            <div class="w-12 h-12 rounded-2xl bg-wa-dark text-white font-extrabold text-lg flex items-center justify-center mb-4">3</div>
+            <h3 class="text-lg font-extrabold text-emerald-950 mb-2">Receba em casa ou retire em SJC</h3>
+            <p class="text-sm text-sage-700 leading-relaxed">
+              Pague por Pix ou link de cartão de crédito. Seu pedido sai lacrado e protegido para entrega em domicílio em Paraibuna ou fica pronto para retirada em SJC.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 5: PAINEL DE DADOS REGIONAIS & EVIDÊNCIAS (GEO / AEO) + BAIRROS DE PARAIBUNA -->
+    <section id="bairros" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Painel de Evidências (AEO) -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-sand-200 shadow-soft">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brandBlue-dark bg-brandBlue-light px-3 py-1 rounded-full mb-3">
+            Dados Logísticos Verificados
+          </span>
+          <h2 class="text-2xl font-extrabold text-emerald-950 mb-4">
+            Ficha de Cobertura: Paraibuna (SP)
+          </h2>
+          <dl class="divide-y divide-sand-200 text-sm">
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">Município / IBGE</dt>
+              <dd class="font-bold text-emerald-950 text-right">Paraibuna – SP (3535606)</dd>
+            </div>
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">População (IBGE 2022)</dt>
+              <dd class="font-bold text-emerald-950 text-right">17.667 habitantes</dd>
+            </div>
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">Faixa de CEP</dt>
+              <dd class="font-bold text-emerald-950 text-right">12260-000 a 12269-999</dd>
+            </div>
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">Rodovia de ligação</dt>
+              <dd class="font-bold text-emerald-950 text-right">Rod. dos Tamoios (SP-099)</dd>
+            </div>
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">Distância até SJC</dt>
+              <dd class="font-bold text-emerald-950 text-right">~38 a 43 km (35–40 min)</dd>
+            </div>
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">DDD / WhatsApp</dt>
+              <dd class="font-bold text-emerald-950 text-right">(12) 98816-4931</dd>
+            </div>
+            <div class="py-3 flex justify-between gap-4">
+              <dt class="text-sage-700 font-medium">Valor da entrega</dt>
+              <dd class="font-bold text-wa-dark text-right">A consultar pelo CEP</dd>
+            </div>
+          </dl>
+          <p class="text-xs text-sage-700 mt-4 pt-4 border-t border-sand-200 leading-relaxed">
+            <strong>Fonte &amp; transparência:</strong> Dados populacionais e código municipal oficiais do Censo Demográfico IBGE 2022; faixa postal ECT/Correios. <em>Limitação:</em> o valor e o prazo da entrega variam conforme bairro (área urbana ou rural), tipo de fórmula e modal de envio, sempre confirmados antes do pagamento. Atualizado em <time datetime="2026-12-07">07/12/2026</time>.
+          </p>
+        </div>
+
+        <!-- Bairros & Corredor Tamoios -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-sand-200 shadow-soft">
+            <h2 class="text-2xl font-extrabold text-emerald-950 mb-2">
+              Bairros de Paraibuna com consulta de entrega
+            </h2>
+            <p class="text-sm text-sage-700 mb-5">
+              Clique no seu bairro para abrir o WhatsApp com a consulta de entrega e orçamento já preenchida (valor de entrega a consultar):
+            </p>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20o%20Centro%20de%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Centro</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Vila%20Am%C3%A9lia%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Vila Amélia</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Vila%20Modesto%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Vila Modesto</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Vila%20Camargo%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Vila Camargo</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Vila%20de%20F%C3%A1tima%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Vila de Fátima</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Bela%20Vista%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Bela Vista</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Colinas%20de%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Colinas de Paraibuna</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20S%C3%A3o%20Germano%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">São Germano</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Alto%20da%20Boa%20Vista%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Alto da Boa Vista</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20Alferes%20Bento%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Alferes Bento</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20o%20Bairro%20da%20Fartura%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Bairro da Fartura</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20valor%20da%20entrega%20e%20or%C3%A7amento%20para%20o%20Bairro%20do%20Telles%2C%20Paraibuna." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-sand-50 hover:bg-emerald-900 hover:text-white border border-sand-300 text-sm font-semibold text-emerald-950 transition-colors">Bairro do Telles / Telles II</a>
+              <a href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Moro%20na%20zona%20rural%20de%20Paraibuna%20e%20gostaria%20de%20consultar%20entrega%20para%20o%20meu%20CEP." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-xl bg-emerald-50 hover:bg-emerald-900 hover:text-white border border-emerald-200 text-sm font-bold text-emerald-950 transition-colors">Zona Rural (Consultar CEP)</a>
+            </div>
+          </div>
+
+          <!-- Bloco Todo o Vale do Paraíba -->
+          <div class="bg-emerald-50 rounded-3xl p-6 sm:p-8 border border-emerald-200 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            <div>
+              <h3 class="text-xl font-extrabold text-emerald-950 mb-1.5">
+                Entregamos em todo o Vale do Paraíba e Litoral Norte
+              </h3>
+              <p class="text-sm text-sage-800 leading-relaxed">
+                Além de Paraibuna, atendemos Jambeiro, Natividade da Serra, Redenção da Serra, São José dos Campos, Jacareí, Caçapava, Taubaté, Caraguatatuba e todos os <strong>39 municípios da RMVale</strong>. <strong>Valor de entrega a consultar.</strong>
+              </p>
+            </div>
+            <a href="/vale-do-paraiba" class="flex-shrink-0 inline-flex items-center justify-center gap-2 px-5 min-h-[46px] bg-emerald-900 hover:bg-emerald-950 text-white font-bold text-sm rounded-xl transition-colors whitespace-nowrap">
+              <span>Ver as 39 cidades</span>
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 6: COMPARATIVO DE PRATICIDADE -->
+    <section class="py-14 px-4 sm:px-6 lg:px-8 bg-white border-y border-sand-200">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950">
+            Pedir na Bella Flora vs. sair de Paraibuna para orçar
+          </h2>
+        </div>
+        <div class="overflow-x-auto rounded-3xl border border-sand-200 shadow-soft">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-sand-100 border-b border-sand-200">
+                <th class="p-4 sm:p-5 font-bold text-emerald-950">Critério</th>
+                <th class="p-4 sm:p-5 font-bold text-sage-700">Ir de carro até outra cidade</th>
+                <th class="p-4 sm:p-5 font-bold text-emerald-950 bg-emerald-50 border-l border-emerald-200">Bella Flora via WhatsApp</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-sand-200 bg-white">
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold text-emerald-950">Orçamento da receita</td>
+                <td class="p-4 sm:p-5 text-sage-700">Deslocamento e fila no balcão</td>
+                <td class="p-4 sm:p-5 font-bold text-emerald-950 bg-emerald-50/50 border-l border-emerald-200">Foto no WhatsApp (12) 98816-4931</td>
+              </tr>
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold text-emerald-950">Tempo na SP-099</td>
+                <td class="p-4 sm:p-5 text-sage-700">~1h15 a 1h20 ida e volta + combustível</td>
+                <td class="p-4 sm:p-5 font-bold text-emerald-950 bg-emerald-50/50 border-l border-emerald-200">Pedido resolvido em poucos minutos</td>
+              </tr>
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold text-emerald-950">Custo de entrega</td>
+                <td class="p-4 sm:p-5 text-sage-700">Duas viagens (levar receita e buscar)</td>
+                <td class="p-4 sm:p-5 font-bold text-emerald-950 bg-emerald-50/50 border-l border-emerald-200">Entrega no seu endereço (valor a consultar)</td>
+              </tr>
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold text-emerald-950">Especialidades juntas</td>
+                <td class="p-4 sm:p-5 text-sage-700">Locais separados para humano e pet</td>
+                <td class="p-4 sm:p-5 font-bold text-emerald-950 bg-emerald-50/50 border-l border-emerald-200">Manipulação, homeopatia, vet e suplementos</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 7: PROVA SOCIAL REAL (MESMAS AVALIAÇÕES VERIFICADAS DO GOOGLE) -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-emerald-900 bg-sage-100 px-3.5 py-1.5 rounded-full mb-3">
+          <i class="bi bi-star-fill text-amber-500" aria-hidden="true"></i> Nota 4,8 no Google (20 avaliações)
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-emerald-950">Avaliações reais de clientes</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <blockquote class="bg-white rounded-3xl p-6 border border-sand-200 shadow-soft flex flex-col justify-between">
+          <p class="text-sm text-sage-800 italic leading-relaxed mb-5">
+            "Os atendentes são muito atenciosos e educados. Atendimento nota 10, entrega pontual e produtos com procedência garantida!"
+          </p>
+          <footer class="pt-4 border-t border-sand-100 text-xs">
+            <strong class="text-emerald-950 text-sm block">Wanessa Souza</strong>
+            <span class="text-sage-700">Avaliação verificada no Google • Vale do Paraíba</span>
+          </footer>
+        </blockquote>
+        <blockquote class="bg-white rounded-3xl p-6 border border-sand-200 shadow-soft flex flex-col justify-between">
+          <p class="text-sm text-sage-800 italic leading-relaxed mb-5">
+            "Atendimento perfeito! Sou cliente há anos. Todos muito educados e prestativos, confio de olhos fechados na qualidade da Bella Flora."
+          </p>
+          <footer class="pt-4 border-t border-sand-100 text-xs">
+            <strong class="text-emerald-950 text-sm block">Shenia Mara Almeida</strong>
+            <span class="text-sage-700">Cliente frequente no Google • São José dos Campos</span>
+          </footer>
+        </blockquote>
+        <blockquote class="bg-white rounded-3xl p-6 border border-sand-200 shadow-soft flex flex-col justify-between">
+          <p class="text-sm text-sage-800 italic leading-relaxed mb-5">
+            "Indico sempre pela pureza dos ingredientes, zero aditivos artificiais e entrega pontual com atendimento direto pelo WhatsApp."
+          </p>
+          <footer class="pt-4 border-t border-sand-100 text-xs">
+            <strong class="text-emerald-950 text-sm block">Camila Ribeiro</strong>
+            <span class="text-sage-700">Cliente recorrente • SJC &amp; Região</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ESTÁGIO 8: 15 FAQs OTIMIZADAS PARA AEO / GEO (30–50 PALAVRAS + ÂNCORAS PERSISTENTES) -->
+    <section id="duvidas" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-sand-100/70 border-t border-sand-200">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-900 bg-white px-3.5 py-1.5 rounded-full border border-sand-200 mb-3">
+            Perguntas Frequentes • Paraibuna (SP)
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-emerald-950 mb-3">
+            15 dúvidas diretas sobre manipulação, homeopatia, vet e entrega
+          </h2>
+          <p class="text-sm text-sage-700">Respostas objetivas atualizadas em <time datetime="2026-12-07">07/12/2026</time>.</p>
+        </div>
+
+        <div class="space-y-3">
+          <details id="faq-entrega-paraibuna" open class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>A Bella Flora entrega fórmulas manipuladas em Paraibuna (SP)?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Sim. A Bella Flora opera a partir de São José dos Campos, ligada a Paraibuna pela Rodovia dos Tamoios (SP-099), e realiza atendimento online pelo WhatsApp (12) 98816-4931 com entrega em domicílio para Paraibuna e todo o Vale do Paraíba. O valor da entrega é a consultar.
+            </p>
+          </details>
+
+          <details id="faq-continuar-formula" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Posso continuar uma fórmula que eu fazia em outra farmácia de Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Sim. Você pode enviar pelo WhatsApp (12) 98816-4931 a foto da sua receita válida ou do rótulo do frasco anterior para avaliação técnica de continuidade. Nossa equipe verifica os ativos, orienta quando uma nova prescrição é exigida e envia o orçamento sem compromisso.
+            </p>
+          </details>
+
+          <details id="faq-homeopatia-paraibuna" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>A Bella Flora atende pedidos de homeopatia para Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Sim. Atendemos solicitações de homeopatia e florais em apresentações como glóbulos, gotas e tabletes, além de fitoterápicos padronizados. Basta enviar a foto da orientação ou receita pelo WhatsApp (12) 98816-4931 para confirmar a disponibilidade da dinamização, prazo de preparo e valor da entrega.
+            </p>
+          </details>
+
+          <details id="faq-veterinaria-paraibuna" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Vocês fazem manipulação veterinária para cães e gatos de Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Sim. Orçamos fórmulas veterinárias personalizadas para cães, gatos e pets com doses ajustadas ao peso do animal, em opções como cápsulas, suspensões orais, pastas e versões que facilitam a aceitação. Envie a receita veterinária pelo WhatsApp (12) 98816-4931 para conferir ativos e entrega.
+            </p>
+          </details>
+
+          <details id="faq-valor-entrega" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Qual é o valor da entrega para Paraibuna e cidades do Vale?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              O valor da entrega para Paraibuna e demais cidades do Vale do Paraíba é a consultar. A taxa varia conforme o bairro, o CEP (faixa 12260-000 a 12269-999 em Paraibuna) e o modal escolhido (entrega agendada ou Correios), sendo sempre informada antes da confirmação do pedido.
+            </p>
+          </details>
+
+          <details id="faq-loja-fisica-sjc" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Vocês têm loja física dentro de Paraibuna ou em São José dos Campos?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              A sede da Bella Flora fica em São José dos Campos (SP), a cerca de 38 a 43 km de Paraibuna pela Rodovia dos Tamoios (SP-099). Moradores de Paraibuna podem pedir 100% pelo WhatsApp com entrega em domicílio (valor a consultar) ou retirar pessoalmente quando estiverem em SJC.
+            </p>
+          </details>
+
+          <details id="faq-bairros-atendidos" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Quais bairros de Paraibuna podem solicitar entrega em domicílio?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Atendemos consultas de entrega para Centro, Vila Amélia, Vila Modesto, Vila Camargo, Vila de Fátima, Bela Vista, Colinas de Paraibuna, São Germano, Alto da Boa Vista, Alferes Bento, Bairro da Fartura e Bairro do Telles. Para endereços de zona rural, informe o CEP no WhatsApp.
+            </p>
+          </details>
+
+          <details id="faq-enviar-receita" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Como enviar receita médica, veterinária ou digital pelo WhatsApp?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Fotografe a receita em local bem iluminado, mostrando nome do paciente ou pet, composição, posologia, data e assinatura do profissional, ou encaminhe o PDF da receita digital para o WhatsApp (12) 98816-4931. Para itens que exigem retenção de via original, nossa equipe informa o procedimento.
+            </p>
+          </details>
+
+          <details id="faq-todo-vale" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>A Bella Flora entrega apenas em Paraibuna ou em todo o Vale do Paraíba?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Entregamos em todo o Vale do Paraíba e Litoral Norte (os 39 municípios da RMVale), incluindo São José dos Campos, Paraibuna, Jambeiro, Natividade da Serra, Redenção da Serra, Jacareí, Caçapava, Taubaté, Pindamonhangaba, Guaratinguetá e Caraguatatuba. O valor da entrega é sempre a consultar.
+            </p>
+          </details>
+
+          <details id="faq-horario" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Qual o horário de atendimento do WhatsApp para pedidos de Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Nosso atendimento pelo WhatsApp (12) 98816-4931 funciona de segunda a sábado, das 08:00 às 20:00, e aos domingos, das 08:00 às 13:00. Mensagens enviadas fora do expediente ficam na fila prioritária para resposta logo na abertura do turno seguinte.
+            </p>
+          </details>
+
+          <details id="faq-pagamento" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Quais formas de pagamento são aceitas nos pedidos para Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Você pode pagar seu pedido via Pix com compensação imediata ou cartão de crédito por link de pagamento seguro. Para entregas com portador ou retirada em São José dos Campos, consulte também a disponibilidade de maquininha no momento do orçamento.
+            </p>
+          </details>
+
+          <details id="faq-prazo" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Qual é o prazo de preparo e entrega das fórmulas em Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              O prazo depende do tipo de formulação (manipulação, homeopatia, veterinária ou suplemento de pronta-entrega) e do modal de envio escolhido para o seu endereço em Paraibuna. Informamos a previsão exata de preparo e entrega diretamente no orçamento antes de você pagar.
+            </p>
+          </details>
+
+          <details id="faq-suplementos" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Posso pedir suplementos e vitaminas sem precisar de receita em Paraibuna?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Sim. Nossa vitrine Linha BF reúne mais de 25 suplementos alimentares de venda livre, incluindo Magnésio Glicinato e Dimalato, Vitaminas D3, B12, C e K2, Ômega 3, Colágeno, Psyllium, Probióticos, Melatonina, Coenzima Q10 e Zinco Quelato, com envio para Paraibuna e todo o Vale.
+            </p>
+          </details>
+
+          <details id="faq-cidades-tamoios" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Atendem cidades vizinhas a Paraibuna na Rodovia dos Tamoios (SP-099)?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Sim. Além de Paraibuna, atendemos pedidos e consultamos entregas para moradores de Jambeiro, Natividade da Serra, Redenção da Serra, São Luiz do Paraitinga, Santa Branca, Salesópolis e Caraguatatuba, utilizando a ligação logística da Rodovia dos Tamoios e Correios.
+            </p>
+          </details>
+
+          <details id="faq-embalagem" class="group bg-white rounded-2xl p-5 border border-sand-200 shadow-sm">
+            <summary class="flex justify-between items-center font-bold text-emerald-950 text-sm sm:text-base cursor-pointer list-none min-h-[28px]">
+              <span>Como as fórmulas, homeopatias e itens veterinários são embalados no transporte?</span>
+              <i class="bi bi-chevron-down text-emerald-900 transition-transform group-open:rotate-180 ml-4" aria-hidden="true"></i>
+            </summary>
+            <p class="mt-3 pt-3 border-t border-sand-100 text-sm text-sage-800 leading-relaxed">
+              Todos os pedidos saem identificados com rótulo completo, lote, validade, lacre de segurança inviolável e embalagem protetora contra impacto, luz e variação térmica no trajeto entre São José dos Campos e Paraibuna. Envios pelos Correios acompanham código de rastreamento.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-emerald-900 text-white text-center">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-2xl sm:text-4xl font-extrabold mb-4 leading-tight">
+          Pronto para pedir sua manipulação, homeopatia ou receita pet em Paraibuna?
+        </h2>
+        <p class="text-sage-200 text-sm sm:text-base mb-7 leading-relaxed">
+          Envie sua foto no WhatsApp agora mesmo e consulte sem compromisso o valor do pedido e da entrega para Paraibuna ou qualquer cidade do Vale do Paraíba.
+        </p>
+        <a
+          href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20Paraibuna%20da%20Bella%20Flora%20e%20gostaria%20de%20um%20or%C3%A7amento%20e%20consultar%20o%20valor%20da%20entrega."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-3 bg-wa hover:bg-wa-hover text-emerald-950 font-extrabold text-base px-8 min-h-[54px] rounded-2xl shadow-glow-wa transition-all"
+        >
+          <i class="bi bi-whatsapp text-2xl" aria-hidden="true"></i>
+          <span>Falar no WhatsApp (12) 98816-4931</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Clean -->
+  <footer class="bg-[#061A13] text-gray-200 text-sm py-12 px-4 sm:px-6 lg:px-8 border-t border-emerald-800/80">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-emerald-800/60">
+        <div>
+          <span class="text-xl font-extrabold text-white block">Bella Flora</span>
+          <p class="text-gray-300 text-sm mt-2 leading-relaxed">
+            Sede em São José dos Campos (SP), com atendimento online e entrega em domicílio em Paraibuna e em todo o Vale do Paraíba (valor a consultar).
+          </p>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Horários &amp; Contato</h3>
+          <p class="text-gray-200 text-sm leading-relaxed">
+            Seg a Sáb: 08:00 às 20:00 • Dom: 08:00 às 13:00<br />
+            WhatsApp: <strong class="text-wa">(12) 98816-4931</strong><br />
+            E-mail: contato@farmaciabellaflora.com.br
+          </p>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-2">Navegação Regional</h3>
+          <ul class="space-y-1.5 text-sm">
+            <li><a href="/" class="text-emerald-200 hover:text-white hover:underline">Página Inicial</a></li>
+            <li><a href="/paraibuna" class="text-white font-bold">Paraibuna (SP)</a></li>
+            <li><a href="/vale-do-paraiba" class="text-emerald-200 hover:text-white hover:underline">Todo o Vale do Paraíba (39 cidades)</a></li>
+            <li><a href="/vitrine" class="text-emerald-200 hover:text-white hover:underline">Vitrine de Suplementos Linha BF</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-300 gap-2">
+        <span>© 2026 Bella Flora. Todos os direitos reservados.</span>
+        <span>São José dos Campos • Paraibuna • Vale do Paraíba (SP)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAB WhatsApp Desktop -->
+  <div class="hidden sm:flex fixed bottom-6 right-6 z-50 items-center">
+    <a
+      href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento%20e%20consultar%20a%20entrega."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center gap-2.5 bg-wa hover:bg-wa-hover text-emerald-950 font-extrabold text-sm px-5 min-h-[52px] rounded-full shadow-glow-wa transition-transform hover:scale-105"
+      aria-label="Abrir WhatsApp da Bella Flora para Paraibuna"
+    >
+      <i class="bi bi-whatsapp text-xl" aria-hidden="true"></i>
+      <span>WhatsApp Paraibuna</span>
+    </a>
+  </div>
+
+  <!-- Barra Fixa Mobile -->
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-sand-200 p-3 shadow-elevated flex items-center gap-3">
+    <div class="flex-1 min-w-0">
+      <span class="text-xs font-bold uppercase text-emerald-900 block truncate">Paraibuna &amp; Vale</span>
+      <span class="text-xs text-sage-700 block truncate">Entrega: valor a consultar</span>
+    </div>
+    <a
+      href="https://wa.me/5512988164931?text=Ol%C3%A1%21%20Sou%20de%20Paraibuna%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento%20e%20consultar%20o%20valor%20da%20entrega."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center gap-2 bg-wa hover:bg-wa-hover text-emerald-950 font-extrabold text-sm px-4 min-h-[46px] rounded-xl shadow-glow-wa flex-shrink-0"
+    >
+      <i class="bi bi-whatsapp text-lg" aria-hidden="true"></i>
+      <span>Enviar Receita</span>
+    </a>
+  </div>
+
+  <script>
+    function submitParaibunaBudget() {
+      var nameInput = document.getElementById('pbName');
+      var serviceInput = document.getElementById('pbService');
+      var neighborhoodInput = document.getElementById('pbNeighborhood');
+      var formatInput = document.getElementById('pbFormat');
+
+      var name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'Cliente';
+      var service = serviceInput ? serviceInput.value : 'Manipulação';
+      var neighborhood = neighborhoodInput ? neighborhoodInput.value : 'Paraibuna';
+      var format = formatInput ? formatInput.value : 'Foto da receita';
+
+      var msg = 'Olá! Meu nome é ' + name + '.\n'
+        + 'Vim pela página de Paraibuna da Bella Flora.\n\n'
+        + '• Especialidade: ' + service + '\n'
+        + '• Local: ' + neighborhood + '\n'
+        + '• Envio: ' + format + '\n\n'
+        + 'Gostaria de receber o orçamento e consultar o valor e prazo da entrega.';
+
+      var url = 'https://wa.me/5512988164931?text=' + encodeURIComponent(msg);
+      trackWhatsAppConversion(url, 'simulador_paraibuna');
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href*="wa.me"]');
+      if (link) {
+        var label = (link.textContent || link.getAttribute('aria-label') || 'whatsapp_paraibuna').trim().slice(0, 60);
+        trackWhatsAppConversion(link.href, label);
+      }
+    });
+  </script>
+</body>
+</html>
