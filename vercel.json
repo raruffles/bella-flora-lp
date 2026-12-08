@@ -3,10 +3,22 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/sjc", "destination": "/sao-jose-dos-campos", "permanent": true },
+    { "source": "/farmacia-manipulacao-sjc", "destination": "/sao-jose-dos-campos", "permanent": true },
+    { "source": "/farmacia-manipulacao-sao-jose-dos-campos", "destination": "/sao-jose-dos-campos", "permanent": true },
     { "source": "/farmacia-manipulacao-paraibuna", "destination": "/paraibuna", "permanent": true },
     { "source": "/manipulacao-paraibuna", "destination": "/paraibuna", "permanent": true },
     { "source": "/homeopatia-paraibuna", "destination": "/paraibuna", "permanent": true },
     { "source": "/veterinaria-paraibuna", "destination": "/paraibuna", "permanent": true },
+    { "source": "/farmacia-manipulacao-taubate", "destination": "/taubate", "permanent": true },
+    { "source": "/farmacia-manipulacao-jacarei", "destination": "/jacarei", "permanent": true },
+    { "source": "/farmacia-manipulacao-cacapava", "destination": "/cacapava", "permanent": true },
+    { "source": "/farmacia-manipulacao-santa-branca", "destination": "/santa-branca", "permanent": true },
+    { "source": "/farmacia-manipulacao-jambeiro", "destination": "/jambeiro", "permanent": true },
+    { "source": "/pinda", "destination": "/pindamonhangaba", "permanent": true },
+    { "source": "/farmacia-manipulacao-pindamonhangaba", "destination": "/pindamonhangaba", "permanent": true },
+    { "source": "/caragua", "destination": "/caraguatatuba", "permanent": true },
+    { "source": "/farmacia-manipulacao-caraguatatuba", "destination": "/caraguatatuba", "permanent": true },
     { "source": "/regiao", "destination": "/vale-do-paraiba", "permanent": true },
     { "source": "/cidades", "destination": "/vale-do-paraiba", "permanent": true }
   ],
@@ -23,8 +35,24 @@
     { "source": "/vitrine/(.*)", "destination": "/vitrine/index.html" },
     { "source": "/produtos", "destination": "/vitrine/index.html" },
     { "source": "/produtos/(.*)", "destination": "/vitrine/index.html" },
+    { "source": "/sao-jose-dos-campos", "destination": "/sao-jose-dos-campos/index.html" },
+    { "source": "/sao-jose-dos-campos/(.*)", "destination": "/sao-jose-dos-campos/index.html" },
     { "source": "/paraibuna", "destination": "/paraibuna/index.html" },
     { "source": "/paraibuna/(.*)", "destination": "/paraibuna/index.html" },
+    { "source": "/jacarei", "destination": "/jacarei/index.html" },
+    { "source": "/jacarei/(.*)", "destination": "/jacarei/index.html" },
+    { "source": "/taubate", "destination": "/taubate/index.html" },
+    { "source": "/taubate/(.*)", "destination": "/taubate/index.html" },
+    { "source": "/cacapava", "destination": "/cacapava/index.html" },
+    { "source": "/cacapava/(.*)", "destination": "/cacapava/index.html" },
+    { "source": "/santa-branca", "destination": "/santa-branca/index.html" },
+    { "source": "/santa-branca/(.*)", "destination": "/santa-branca/index.html" },
+    { "source": "/jambeiro", "destination": "/jambeiro/index.html" },
+    { "source": "/jambeiro/(.*)", "destination": "/jambeiro/index.html" },
+    { "source": "/pindamonhangaba", "destination": "/pindamonhangaba/index.html" },
+    { "source": "/pindamonhangaba/(.*)", "destination": "/pindamonhangaba/index.html" },
+    { "source": "/caraguatatuba", "destination": "/caraguatatuba/index.html" },
+    { "source": "/caraguatatuba/(.*)", "destination": "/caraguatatuba/index.html" },
     { "source": "/vale-do-paraiba", "destination": "/vale-do-paraiba/index.html" },
     { "source": "/vale-do-paraiba/(.*)", "destination": "/vale-do-paraiba/index.html" }
   ],
@@ -42,6 +70,12 @@
       "source": "/imgs/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }
       ]
     },
     {

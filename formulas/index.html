@@ -2187,10 +2187,18 @@
           <p class="leading-relaxed text-gray-300 text-sm mb-4">
             Entregamos em <strong>todo o Vale do Paraíba</strong> (valor de entrega a consultar) e enviamos via Correios para todo o Brasil.
           </p>
-          <div class="flex flex-wrap items-center gap-2 mb-4 text-xs">
-            <a href="/paraibuna" class="px-3 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-white font-semibold border border-emerald-700 transition-colors">Atendimento Paraibuna</a>
-            <a href="/vale-do-paraiba" class="px-3 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-200 font-semibold border border-emerald-700 transition-colors">Vale do Paraíba (39 cidades)</a>
-            <a href="/vitrine" class="px-3 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-brandBlue font-semibold border border-emerald-700 transition-colors">Vitrine BF</a>
+          <div class="flex flex-wrap items-center gap-1.5 mb-4 text-xs">
+            <a href="/sao-jose-dos-campos" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">São José dos Campos</a>
+            <a href="/paraibuna" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-white font-semibold border border-emerald-700 transition-colors">Paraibuna</a>
+            <a href="/jacarei" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Jacareí</a>
+            <a href="/cacapava" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Caçapava</a>
+            <a href="/taubate" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Taubaté</a>
+            <a href="/santa-branca" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Santa Branca</a>
+            <a href="/jambeiro" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Jambeiro</a>
+            <a href="/pindamonhangaba" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Pindamonhangaba</a>
+            <a href="/caraguatatuba" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-emerald-100 font-semibold border border-emerald-700 transition-colors">Caraguatatuba</a>
+            <a href="/vale-do-paraiba" class="px-2.5 py-1 rounded-lg bg-emerald-800 hover:bg-emerald-700 text-white font-bold border border-emerald-600 transition-colors">Todo o Vale (39 cidades)</a>
+            <a href="/vitrine" class="px-2.5 py-1 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-brandBlue font-semibold border border-emerald-700 transition-colors">Vitrine BF</a>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <span class="px-3 py-1.5 rounded-lg bg-emerald-900/90 text-brandBlue font-bold text-xs border border-emerald-700">
@@ -2285,7 +2293,8 @@
         badge: "Valor a consultar",
         desc: "Atendimento direto em todos os bairros de São José dos Campos (Zona Sul, Zona Oeste, Zona Leste, Centro, Aquarius, Urbanova, etc.) com embalagem lacrada e proteção térmica.",
         terms: "Consulte disponibilidade, prazo e valor de entrega para seu endereço pelo WhatsApp.",
-        waQuery: "Gostaria de consultar o prazo e o valor da entrega para São José dos Campos."
+        waQuery: "Gostaria de consultar o prazo e o valor da entrega para São José dos Campos.",
+        extraLink: { href: "/sao-jose-dos-campos", label: "Abrir página completa de SJC →" }
       },
       paraibuna: {
         title: "Paraibuna (Corredor Tamoios — SP-099)",
@@ -2302,7 +2311,8 @@
         badge: "Valor a consultar",
         desc: "Atendemos Jacareí com entrega residencial e comercial, garantindo agilidade e conservação adequada do seu pedido.",
         terms: "Consulte disponibilidade e valor de entrega para seu bairro pelo WhatsApp.",
-        waQuery: "Gostaria de consultar o valor da entrega por motoboy para Jacareí."
+        waQuery: "Gostaria de consultar o valor da entrega por motoboy para Jacareí.",
+        extraLink: { href: "/jacarei", label: "Abrir página completa de Jacareí →" }
       },
       cacapava: {
         title: "Todo o Vale do Paraíba & Litoral Norte (39 cidades)",
@@ -2526,28 +2536,26 @@
   <!-- ========================================== -->
   <!-- BARRA DE COOKIES E CACHE (LGPD & PRIVACIDADE) -->
   <!-- ========================================== -->
-  <aside id="cookieCacheBanner" class="fixed bottom-0 sm:bottom-3 left-0 right-0 sm:left-3 sm:right-auto sm:max-w-sm z-40 p-3 sm:p-3.5 bg-emerald-950/95 text-white border-t sm:border border-emerald-800/80 sm:rounded-2xl shadow-xl backdrop-blur-md transition-all duration-300 transform translate-y-0" role="dialog" aria-live="polite" aria-label="Aviso de Cookies e Privacidade">
-    <div class="flex items-start gap-2.5">
-      <div class="flex-1">
-        <p class="text-gray-200 text-xs leading-snug mb-2">
-          Usamos cookies essenciais para navegação e atendimento no WhatsApp (LGPD).
-        </p>
-        <div class="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onclick="acceptAllCookies()"
-            class="px-3 py-1.5 bg-brandBlue hover:bg-brandBlue-hover text-white text-xs font-bold rounded-lg shadow-sm transition-all"
-          >
-            Aceitar
-          </button>
-          <button
-            type="button"
-            onclick="acceptNecessaryCookies()"
-            class="px-2.5 py-1.5 bg-emerald-900 hover:bg-emerald-800 text-gray-200 text-xs font-semibold rounded-lg border border-emerald-700 transition-colors"
-          >
-            Essenciais
-          </button>
-        </div>
+  <aside id="cookieCacheBanner" class="fixed bottom-0 sm:bottom-2 left-0 right-0 sm:left-3 sm:right-auto z-40 py-2 px-3.5 bg-emerald-950/95 text-white border-t sm:border border-emerald-800/80 sm:rounded-full shadow-lg backdrop-blur-md transition-all duration-300 transform translate-y-0" role="dialog" aria-live="polite" aria-label="Aviso de Cookies e Privacidade">
+    <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5">
+      <p class="text-gray-200 text-xs leading-none whitespace-nowrap">
+        Cookies essenciais (LGPD).
+      </p>
+      <div class="flex items-center gap-1.5">
+        <button
+          type="button"
+          onclick="acceptAllCookies()"
+          class="px-3 py-1 bg-brandBlue hover:bg-brandBlue-hover text-white text-xs font-bold rounded-full shadow-sm transition-all"
+        >
+          Aceitar
+        </button>
+        <button
+          type="button"
+          onclick="acceptNecessaryCookies()"
+          class="px-2.5 py-1 bg-emerald-900 hover:bg-emerald-800 text-gray-200 text-xs font-semibold rounded-full border border-emerald-700 transition-colors"
+        >
+          Essenciais
+        </button>
       </div>
       <button
         type="button"

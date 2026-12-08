@@ -1,0 +1,67 @@
+/* Bella Flora — Shared styles for regional SEO/GEO/AEO landing pages */
+*, html, body, button, input, select, textarea, h1, h2, h3, h4, h5, h6, p, span, a, label {
+  font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  color: #1D302A;
+  background-color: #FAF8F5;
+  overflow-x: hidden;
+}
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+}
+.skip-link {
+  position: absolute;
+  top: -999px;
+  left: 1rem;
+  background: #081C15;
+  color: #FFFFFF;
+  padding: 0.75rem 1.25rem;
+  z-index: 9999;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+.skip-link:focus {
+  top: 1rem;
+  outline: 3px solid #29A2E5;
+  outline-offset: 2px;
+}
+:focus-visible {
+  outline: 2px solid #29A2E5;
+  outline-offset: 3px;
+}
+.apple-glass {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px) saturate(170%);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  border-bottom: 1px solid rgba(220, 215, 205, 0.65);
+}
+.apple-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(225, 220, 210, 0.85);
+  box-shadow: 0 10px 30px -10px rgba(8, 28, 21, 0.06);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+}
+.apple-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(41, 162, 229, 0.45);
+  box-shadow: 0 22px 44px -16px rgba(8, 28, 21, 0.12);
+}
+.hero-pattern {
+  background-color: #FAF8F5;
+  background-image: radial-gradient(#E7DFD1 0.85px, transparent 0.85px);
+  background-size: 24px 24px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .apple-card:hover {
+    transform: none !important;
+  }
+}
