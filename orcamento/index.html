@@ -896,35 +896,77 @@
           <div class="flex flex-wrap gap-2" id="geoTabsContainer">
             <button
               onclick="selectGeoCity('sjc', this)"
-              class="geo-pill-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-900 text-white shadow-sm transition-all apple-btn"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-900 text-white shadow-sm transition-all apple-btn"
               data-city="sjc"
             >
-              📍 São José dos Campos
+              📍 SJC (Sede)
             </button>
             <button
               onclick="selectGeoCity('paraibuna', this)"
-              class="geo-pill-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
               data-city="paraibuna"
             >
               📍 Paraibuna
             </button>
             <button
               onclick="selectGeoCity('jacarei', this)"
-              class="geo-pill-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
               data-city="jacarei"
             >
               📍 Jacareí
             </button>
             <button
               onclick="selectGeoCity('cacapava', this)"
-              class="geo-pill-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
               data-city="cacapava"
             >
-              🗺️ Todo o Vale do Paraíba
+              📍 Caçapava
+            </button>
+            <button
+              onclick="selectGeoCity('taubate', this)"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              data-city="taubate"
+            >
+              📍 Taubaté
+            </button>
+            <button
+              onclick="selectGeoCity('santaBranca', this)"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              data-city="santaBranca"
+            >
+              📍 Santa Branca
+            </button>
+            <button
+              onclick="selectGeoCity('jambeiro', this)"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              data-city="jambeiro"
+            >
+              📍 Jambeiro
+            </button>
+            <button
+              onclick="selectGeoCity('pinda', this)"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              data-city="pinda"
+            >
+              📍 Pindamonhangaba
+            </button>
+            <button
+              onclick="selectGeoCity('caragua', this)"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              data-city="caragua"
+            >
+              📍 Caraguatatuba
+            </button>
+            <button
+              onclick="selectGeoCity('vale', this)"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              data-city="vale"
+            >
+              🗺️ Todo o Vale (39)
             </button>
             <button
               onclick="selectGeoCity('brasil', this)"
-              class="geo-pill-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
+              class="geo-pill-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-sage-800 border border-sand-200 hover:bg-sand-100 transition-all apple-btn"
               data-city="brasil"
             >
               🇧🇷 Todo o Brasil
@@ -2315,10 +2357,64 @@
         extraLink: { href: "/jacarei", label: "Abrir página completa de Jacareí →" }
       },
       cacapava: {
+        title: "Caçapava (Eixo Via Dutra — BR-116)",
+        type: "🚚 Entrega Regional & Envio",
+        badge: "Valor a consultar",
+        desc: "Atendemos Caçapava (~21 km de SJC pela BR-116, CEPs 12280-001 a 12299-999): Centro, Maria Elmira, Terras do Vale, Caçapava Velha, Bairro do Grama, Vila Resende e Residencial Colinas.",
+        terms: "Entrega em Caçapava e todo o Vale do Paraíba • Valor e prazo a consultar pelo WhatsApp.",
+        waQuery: "Sou de Caçapava e gostaria de consultar o valor e prazo de entrega para meu bairro/CEP.",
+        extraLink: { href: "/cacapava", label: "Abrir página completa de Caçapava →" }
+      },
+      taubate: {
+        title: "Taubaté (Eixo Via Dutra — BR-116)",
+        type: "🚚 Entrega Regional & Correios",
+        badge: "Valor a consultar",
+        desc: "Atendemos Taubaté (~43 km de SJC pela BR-116, CEPs 12000-001 a 12119-999): Centro, Jardim das Nações, Jardim Paulista, Independência, Quiririm, Vila São José, Bonfim e região.",
+        terms: "Entrega em Taubaté e todo o Vale do Paraíba • Valor e prazo a consultar pelo WhatsApp.",
+        waQuery: "Sou de Taubaté e gostaria de consultar o valor e prazo de entrega para meu bairro/CEP.",
+        extraLink: { href: "/taubate", label: "Abrir página completa de Taubaté →" }
+      },
+      santaBranca: {
+        title: "Santa Branca (Rod. Nilo Máximo — SP-077)",
+        type: "🚚 Entrega Regional & Envio",
+        badge: "Valor a consultar",
+        desc: "Atendemos Santa Branca (~31 km de SJC via Jacareí / SP-077, CEP geral 12380-000): Centro, Planalto Alzira, Jardim Urupema, Jardim das Flores, Jardim Pires, Angola e chácaras.",
+        terms: "Entrega em Santa Branca e todo o Vale do Paraíba • Valor e prazo a consultar pelo WhatsApp.",
+        waQuery: "Sou de Santa Branca e gostaria de consultar o valor e prazo de entrega para meu bairro.",
+        extraLink: { href: "/santa-branca", label: "Abrir página completa de Santa Branca →" }
+      },
+      jambeiro: {
+        title: "Jambeiro (Eixo SP-099 & SP-103)",
+        type: "🚚 Entrega Regional & Envio",
+        badge: "Valor a consultar",
+        desc: "Atendemos Jambeiro (~31 km de SJC pela SP-099/SP-103, CEPs 12270-000 a 12279-999): Centro, Recanto Santa Bárbara, Alpes de Jambeiro e área rural.",
+        terms: "Entrega em Jambeiro e todo o Vale do Paraíba • Valor e prazo a consultar pelo WhatsApp.",
+        waQuery: "Sou de Jambeiro e gostaria de consultar o valor e prazo de entrega para meu endereço.",
+        extraLink: { href: "/jambeiro", label: "Abrir página completa de Jambeiro →" }
+      },
+      pinda: {
+        title: "Pindamonhangaba (BR-116 & SP-062)",
+        type: "📦 Envio Regional & Correios (Sedex / PAC)",
+        badge: "Valor a consultar",
+        desc: "Atendemos Pindamonhangaba (~58 km de SJC, CEPs 12400-000 a 12459-999): Centro, São Benedito, Vila Rica, Village Paineiras, Colonial Village e demais bairros.",
+        terms: "Envio com rastreamento para Pindamonhangaba • Valor e prazo a consultar pelo WhatsApp.",
+        waQuery: "Sou de Pindamonhangaba e gostaria de consultar o valor e prazo de envio para meu CEP.",
+        extraLink: { href: "/pindamonhangaba", label: "Abrir página completa de Pinda →" }
+      },
+      caragua: {
+        title: "Caraguatatuba & Litoral Norte (SP-099)",
+        type: "📦 Envio Rastreado via Tamoios / Correios",
+        badge: "Valor a consultar",
+        desc: "Atendemos Caraguatatuba (~82 km de SJC pela Rodovia dos Tamoios SP-099, CEPs 11660-000 a 11689-999): Centro, Martim de Sá, Indaiá, Aruan, Massaguaçu e Tabatinga.",
+        terms: "Envio com proteção contra umidade para o Litoral Norte • Valor a consultar pelo WhatsApp.",
+        waQuery: "Sou de Caraguatatuba e gostaria de consultar o valor e prazo de envio para meu CEP.",
+        extraLink: { href: "/caraguatatuba", label: "Abrir página completa de Caraguá →" }
+      },
+      vale: {
         title: "Todo o Vale do Paraíba & Litoral Norte (39 cidades)",
         type: "🗺️ Entrega Regional & Correios (Sedex / PAC)",
         badge: "Valor a consultar",
-        desc: "Entregamos em todo o Vale do Paraíba: Caçapava, Taubaté, Paraibuna, Jambeiro, Natividade da Serra, Pindamonhangaba, Tremembé, Guaratinguetá, Lorena, Cruzeiro, Campos do Jordão, Caraguatatuba e todos os 39 municípios da RMVale.",
+        desc: "Entregamos em todos os 39 municípios da RMVale: SJC, Paraibuna, Jacareí, Caçapava, Taubaté, Santa Branca, Jambeiro, Pindamonhangaba, Caraguatatuba, Guaratinguetá, Lorena, Cruzeiro, Campos do Jordão e mais.",
         terms: "Entrega em todo o Vale do Paraíba • O valor e o prazo variam conforme o CEP (a consultar).",
         waQuery: "Gostaria de consultar o valor e o prazo da entrega para minha cidade no Vale do Paraíba.",
         extraLink: { href: "/vale-do-paraiba", label: "Ver todas as 39 cidades do Vale →" }
